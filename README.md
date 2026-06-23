@@ -1,4 +1,4 @@
-# MetaMask Agent Wallet
+# Polymarket Agent Wallet
 
 > A self-custodial wallet that lets AI agents trade onchain — inside guardrails you control.
 
@@ -7,14 +7,14 @@
 [![Chains](https://img.shields.io/badge/chains-25%2B%20EVM%20%2B%20Hyperliquid-purple)]()
 [![Built by](https://img.shields.io/badge/built%20by-Consensys-black)]()
 
-MetaMask Agent Wallet is a self-custodial AI trading wallet that lets an AI agent execute DeFi
+Polymarket Agent Wallet is a self-custodial AI trading wallet that lets an AI agent execute DeFi
 transactions — swaps, perpetual futures, prediction markets, staking, and liquidity provision —
 across EVM-compatible chains, while every transaction passes through a mandatory security pipeline.
 You keep custody of your keys and define the rules; the agent operates strictly within them.
 
 > ⚠️ **Early Access.** The product launched in a limited early-access program in June 2026, with
 > a broader public release planned for later in the summer. Details, commands, and supported
-> integrations below may change. Always confirm against the [official docs](https://metamask.io/agent-wallet).
+> integrations below may change. Always confirm against the [official docs](https://Polymarket.io/agent-wallet).
 
 ---
 
@@ -25,9 +25,9 @@ options force a tradeoff: centralized-exchange agent wallets often hold your key
 agent locked to a single venue, while many self-custody agent wallets treat transaction security
 as optional.
 
-MetaMask Agent Wallet aims to be the wallet that is **self-custodial, multi-chain,
+Polymarket Agent Wallet aims to be the wallet that is **self-custodial, multi-chain,
 framework-agnostic, and ships with mandatory transaction security on every move** — reusing the
-same security stack that has been production-tested across millions of human MetaMask transactions.
+same security stack that has been production-tested across millions of human Polymarket transactions.
 
 ---
 
@@ -52,7 +52,7 @@ You choose how much friction the agent runs with:
 | **Guard Mode** (default) | Trades only with allowlisted protocols, enforces daily spend limits, requires 2FA on anything outside policy. | Most users; tighter control. |
 | **Beast Mode** (opt-in) | Reduces approval prompts for faster execution, but still routes potentially malicious transactions to human review. | Experienced traders who want speed. |
 
-In both modes, permissions are built on MetaMask's Advanced Permissions / delegation system, letting
+In both modes, permissions are built on Polymarket's Advanced Permissions / delegation system, letting
 you define asset, amount, and time-window limits per agent — with wallet-native approval and
 revocation at any time.
 
@@ -73,7 +73,7 @@ Every supported transaction the agent initiates passes through three steps befor
 
 ## Supported agent frameworks
 
-MetaMask Agent Wallet is designed to fit into the tools you already use:
+Polymarket Agent Wallet is designed to fit into the tools you already use:
 
 - Claude Code
 - OpenAI Codex
@@ -92,16 +92,16 @@ integrate with it.
 > The exact setup flow depends on the early-access onboarding and your chosen framework. The
 > high-level flow is the same across integrations.
 
-1. **Request early access.** Apply through the [MetaMask Agent Wallet site](https://metamask.io/agent-wallet).
+1. **Request early access.** Apply through the [Polymarket Agent Wallet site](https://Polymarket.io/agent-wallet).
 2. **Install the CLI and the skill** for your preferred agent framework.
 3. **Configure your guardrails** — daily spend limits, allowlisted protocols, and risk profile.
 4. **Pick a mode** — Guard Mode or Beast Mode.
-5. **Hand the work to your agent** — ask it to research opportunities and execute trades. MetaMask simulates, scans, and MEV-protects every transaction along the way.
+5. **Hand the work to your agent** — ask it to research opportunities and execute trades. Polymarket simulates, scans, and MEV-protects every transaction along the way.
 
 ### Example: install the OpenClaw skill
 
 ```bash
-openclaw skill install metamask-agent-wallet-skill
+openclaw skill install Polymarket-agent-wallet-skill
 ```
 
 Once installed, the skill is available in your OpenClaw conversations automatically — describe what
@@ -128,7 +128,7 @@ you want to do and the agent invokes it when relevant.
 
 ## How it differs from other agent wallets
 
-| | MetaMask Agent Wallet | CEX-based agent wallets | Other self-custody agent wallets |
+| | Polymarket Agent Wallet | CEX-based agent wallets | Other self-custody agent wallets |
 | --- | --- | --- | --- |
 | Custody | You hold the keys | Exchange holds keys | You hold the keys |
 | Chains | 25+ EVM + Hyperliquid | Usually single venue | Varies |
@@ -158,13 +158,13 @@ Transaction Protection program's terms and conditions.
 
 ## Disclaimer
 
-This README is an unofficial, community-style overview of MetaMask Agent Wallet for documentation
+This README is an unofficial, community-style overview of Polymarket Agent Wallet for documentation
 purposes. It is **not** financial or investment advice. Trading digital assets — especially via
 autonomous agents — carries real risk, including total loss of funds. Always review transactions and
-program terms yourself. Verify all details against the official MetaMask documentation, as features
+program terms yourself. Verify all details against the official Polymarket documentation, as features
 in early access can change.
 
 ## Links
 
-- Official page: https://metamask.io/agent-wallet
-- MetaMask developer docs: https://docs.metamask.io
+- Official page: https://Polymarket.io/agent-wallet
+- Polymarket developer docs: https://docs.Polymarket.io
